@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — GlitzUp Fashion</title>
+    <meta name="description"
+        content="Browse GlitzUp Fashion's full collection. Hoodies, tops, accessories — all the Y2K streetwear you need." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">Glitz<span>Up</span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Glitz<span>Up</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="darkModeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="cartToggle" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <div class="empty-icon">🛍️</div>
+                <p>Your bag is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn-primary">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Shop Hero -->
+    <section class="shop-hero">
+        <div class="container">
+            <h1>The <span class="glow-text">Shop</span> 🛒</h1>
+            <p>Find your next obsession. Filter, browse, and bag it up.</p>
+        </div>
+    </section>
+
+    <!-- Product Listing -->
+    <section class="section" id="shopProducts">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hoodies">Hoodies</button>
+                <button class="filter-btn" data-filter="tops">Tops</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productGrid">
+                <!-- Product 1 -->
+                <div class="product-card glass reveal" data-category="hoodies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&h=650&fit=crop"
+                            alt="Neon Dreams Hoodie" />
+                        <button class="quick-add" data-name="Neon Dreams Hoodie" data-price="59.99"
+                            data-img="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Hoodies</span>
+                        <h3>Neon Dreams Hoodie</h3>
+                        <p class="price">$59.99</p>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card glass reveal" data-category="tops">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500&h=650&fit=crop"
+                            alt="Lavender Crop Top" />
+                        <button class="quick-add" data-name="Lavender Crop Top" data-price="34.99"
+                            data-img="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tops</span>
+                        <h3>Lavender Crop Top</h3>
+                        <p class="price">$34.99</p>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card glass reveal" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=500&h=650&fit=crop"
+                            alt="Chunky Chain Set" />
+                        <button class="quick-add" data-name="Chunky Chain Set" data-price="24.99"
+                            data-img="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3>Chunky Chain Set</h3>
+                        <p class="price">$24.99</p>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card glass reveal" data-category="tops">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&h=650&fit=crop"
+                            alt="Oversized Graphic Tee" />
+                        <button class="quick-add" data-name="Oversized Graphic Tee" data-price="39.99"
+                            data-img="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tops</span>
+                        <h3>Oversized Graphic Tee</h3>
+                        <p class="price">$39.99</p>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card glass reveal" data-category="hoodies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=650&fit=crop"
+                            alt="Midnight Zip-Up" />
+                        <button class="quick-add" data-name="Midnight Zip-Up" data-price="64.99"
+                            data-img="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Hoodies</span>
+                        <h3>Midnight Zip-Up</h3>
+                        <p class="price">$64.99</p>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card glass reveal" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=650&fit=crop"
+                            alt="Retro Shades" />
+                        <button class="quick-add" data-name="Retro Shades" data-price="19.99"
+                            data-img="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3>Retro Shades</h3>
+                        <p class="price">$19.99</p>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-card glass reveal" data-category="tops">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500&h=650&fit=crop"
+                            alt="Pink Cloud Tee" />
+                        <button class="quick-add" data-name="Pink Cloud Tee" data-price="29.99"
+                            data-img="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tops</span>
+                        <h3>Pink Cloud Tee</h3>
+                        <p class="price">$29.99</p>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-card glass reveal" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=500&h=650&fit=crop"
+                            alt="Beanie Bundle" />
+                        <button class="quick-add" data-name="Beanie Bundle" data-price="22.99"
+                            data-img="https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=100&h=100&fit=crop">Add
+                            to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3>Beanie Bundle</h3>
+                        <p class="price">$22.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">Glitz<span>Up</span></a>
+                    <p>Your go-to Gen Z fashion brand. Bold, trendy, and unapologetically expressive.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Hoodies</a></li>
+                        <li><a href="shop.html">Tops</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="about.html">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="about.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GlitzUp Fashion. All rights reserved. Made with ✨ &amp; 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
